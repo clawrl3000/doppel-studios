@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Quicksand:wght@400;500;600;700&display=swap');
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-zen-50 text-zen-700 font-sans antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-bold text-zen-800;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 bg-pond-500 text-white font-semibold rounded-full
+           hover:bg-pond-600 transition-all duration-300 hover:shadow-lg hover:shadow-pond-500/25 hover:-translate-y-0.5;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 bg-blossom-100 text-blossom-600 font-semibold rounded-full
+           hover:bg-blossom-200 transition-all duration-300 hover:shadow-lg hover:shadow-blossom-400/20 hover:-translate-y-0.5;
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 border-2 border-pond-400 text-pond-600 font-semibold rounded-full
+           hover:bg-pond-50 transition-all duration-300 hover:-translate-y-0.5;
+  }
+  .section-padding {
+    @apply px-4 sm:px-6 lg:px-8 py-16 sm:py-20 lg:py-24;
+  }
+  .container-narrow {
+    @apply max-w-5xl mx-auto;
+  }
+  .card {
+    @apply bg-white rounded-2xl shadow-sm border border-zen-200/60 p-6 sm:p-8
+           hover:shadow-md transition-shadow duration-300;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-zen-100;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-pond-300 rounded-full;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-pond-400;
+}
